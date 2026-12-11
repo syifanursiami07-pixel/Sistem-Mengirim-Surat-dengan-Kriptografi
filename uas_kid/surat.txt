@@ -1,0 +1,8 @@
+SURAT KETERANGAN NILAI (DATA FIKTIF UNTUK UJI KEAMANAN DATA)
+Menerangkan bahwa mahasiswa berikut:
+Nama: Contoh Mahasiswa Fiktif
+NIM: 0000001
+Program Studi: S1 Sains Data
+memperoleh nilai huruf sebagai berikut:
+Keamanan dan Integritas Data: C
+Basis Data: B
