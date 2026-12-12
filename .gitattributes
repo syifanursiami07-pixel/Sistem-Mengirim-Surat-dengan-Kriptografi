@@ -1,0 +1,8 @@
+*.txt   -text
+*.csv   -text
+*.sha256 -text
+*.sig   binary
+*.paket binary
+*.enc   binary
+*.pdf   binary
+*.pem   -text
