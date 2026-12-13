@@ -1,0 +1,3 @@
+LAPORAN UAS KID Kelompok_3
+Versi 1: draf awal (DIPALSUKAN).
+Sistem memakai AES-GCM dan Ed25519.

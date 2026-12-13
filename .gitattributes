@@ -6,3 +6,6 @@
 *.enc   binary
 *.pdf   binary
 *.pem   -text
+*.json  -text
+*.asc   -text
+*.gpg   binary
